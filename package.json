@@ -1,0 +1,27 @@
+{
+  "name": "sports-index-api",
+  "version": "1.0.0",
+  "description": "Sports Index API - a small, authenticated Node.js service that submits URL updates and deletions to the Google Indexing API, with a credential-free demo mode.",
+  "license": "MIT",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "indexing-api",
+    "google-indexing",
+    "seo",
+    "express",
+    "vercel",
+    "sports"
+  ],
+  "dependencies": {
+    "express": "^5.3.0",
+    "google-auth-library": "^11.4.1"
+  }
+}

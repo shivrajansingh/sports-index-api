@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sample-001",
+    "url": "https://example.com/scores/lakers-vs-celtics",
+    "type": "URL_UPDATED",
+    "status": "simulated",
+    "notifiedAt": "2026-01-15T12:00:00.000Z"
+  },
+  {
+    "id": "sample-002",
+    "url": "https://example.com/fixtures/premier-league-matchday-21",
+    "type": "URL_UPDATED",
+    "status": "simulated",
+    "notifiedAt": "2026-01-15T12:05:00.000Z"
+  },
+  {
+    "id": "sample-003",
+    "url": "https://example.com/standings/2025-26",
+    "type": "URL_UPDATED",
+    "status": "simulated",
+    "notifiedAt": "2026-01-15T12:10:00.000Z"
+  },
+  {
+    "id": "sample-004",
+    "url": "https://example.com/scores/old-match-report",
+    "type": "URL_DELETED",
+    "status": "simulated",
+    "notifiedAt": "2026-01-15T12:15:00.000Z"
+  }
+]
