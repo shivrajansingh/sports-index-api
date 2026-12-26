@@ -227,4 +227,15 @@ if (require.main === module) {
   });
 }
 
-module.exports = { createApp };
+let vercelApp;
+
+function handler(req, res) {
+  if (!vercelApp) {
+    vercelApp = createApp({ config: loadConfig(process.env) });
+  }
+  return vercelApp(req, res);
+}
+
+handler.createApp = createApp;
+module.exports = handler;
+module.exports.createApp = createApp;
